@@ -250,16 +250,17 @@
             width: 280px;
             height: 280px;
             border-radius: 50%;
-            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 5rem;
-            font-weight: 700;
-            color: white;
+            background: #EFF6FF;
+            overflow: hidden;
             flex-shrink: 0;
             box-shadow: 0 20px 60px rgba(27,79,138,0.25);
-            letter-spacing: -2px;
+            border: 4px solid white;
+        }
+
+        .hero-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
         }
 
         /* About */
@@ -781,7 +782,7 @@
         @media (max-width: 600px) {
             section { padding: 3.5rem 1.25rem; }
             .hero-name { font-size: 2rem; }
-            .hero-avatar { width: 180px; height: 180px; font-size: 3rem; }
+            .hero-avatar { width: 180px; height: 180px; }
             .section-title { font-size: 1.5rem; }
             .case-grid { grid-template-columns: 1fr; }
         }
@@ -836,7 +837,9 @@
                 <a href="resume.pdf" download class="btn-secondary">Download Resume ↓</a>
             </div>
         </div>
-        <div class="hero-avatar">VB</div>
+        <div class="hero-avatar">
+            <img src="photo.jpg" alt="Vasanti Budihal" />
+        </div>
     </div>
 </section>
 
